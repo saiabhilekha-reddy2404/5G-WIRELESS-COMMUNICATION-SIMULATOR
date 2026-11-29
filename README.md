@@ -37,9 +37,6 @@ The 5G Wireless Communication Simulator is a Python-based project designed to an
 │
 ├── docs/
 │   └── working_principle.md
-│
-├── results/
-│
 ├── README.md
 └── LICENSE
 ```
